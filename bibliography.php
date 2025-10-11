@@ -4,6 +4,7 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
+        <?php include 'nav.php'; ?>
         <h1>Possible sources</h1>
         <ol>
             <li>Black Transparency, Methaven <a href="https://www.sternberg-press.com/product/black-transparency-the-right-to-know-in-the-age-of-mass-surveillance/">Link</a></li>
