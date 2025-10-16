@@ -1,8 +1,10 @@
 <nav class="nav__main">
             <ul>
                 <div id="">
-                <li style="font-family: serif;">&dagger; Memento Mori Internet</li>
-                <li><a href="#01">⟴</a></li>
+                <li style="font-family: serif;"><a href="/index.php">&dagger; Memento Mori </a></li>
+                <li><a href="/assignments/01.php">⟴</a></li>
+                <li><a href="/assignments/02.php">⟴</a></li>
+                <li><a href="/assignments/03.php">⟴</a></li>
                 </div>
 
                 <div id="" class="">
